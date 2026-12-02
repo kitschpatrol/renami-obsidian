@@ -3,7 +3,7 @@
   "authorUrl": "https://ericmika.com",
   "description": "Content-aware automatic note file name management.",
   "id": "renami",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "isDesktopOnly": true,
   "minAppVersion": "1.13.4",
   "name": "Renami"

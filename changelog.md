@@ -5,11 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.3.3] - 2026-12-02
 
 ### Maintenance
 
 - Standardize build and development cleanup on `shx`, remove `rimraf`, and rename `renami:local-deploy` to `renami:deploy-local`.
+- Update the bundled `debounce` and `plur` requirements to `^4.0.0` and `^7.0.0`, respectively.
+- Refresh contributor tooling to shared-config 8.15, obsidian-typings 6.64, and pnpm 12.25.1. Remove redundant ESLint, CSpell, and Knip overrides and the expired release-age exemption for Renami 0.3.4.
+- Backfill the changelog, draft future entries with Chagent 0.8 during `pnpm release`, and update the release-notes action to v3 in both GitHub release workflows.
+- Refresh the GitHub Actions used to install pnpm, sync repository metadata, and open dependency-update pull requests.
 
 ## [0.3.2] - 2026-11-02
 
@@ -112,7 +118,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up TypeScript/esbuild bundling, manifest generation, shared lint tooling, demo-vault hot reload, and automated GitHub releases using the published Renami package.
 
-[Unreleased]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.2...HEAD
 [0.1.0]: https://github.com/kitschpatrol/renami-obsidian/releases/tag/0.1.0
 [0.1.1]: https://github.com/kitschpatrol/renami-obsidian/compare/0.1.0...0.1.1
 [0.1.2]: https://github.com/kitschpatrol/renami-obsidian/compare/0.1.1...0.1.2
@@ -120,3 +125,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.3.0]: https://github.com/kitschpatrol/renami-obsidian/compare/0.2.0...0.3.0
 [0.3.1]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.0...0.3.1
 [0.3.2]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.1...0.3.2
+[0.3.3]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.2...0.3.3
