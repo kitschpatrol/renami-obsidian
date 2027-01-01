@@ -89,6 +89,9 @@ export class RenamiPluginSettingTab extends PluginSettingTab {
 	private blurActiveElement(): void {
 		const active = this.containerEl.doc.activeElement
 
+		// `instanceof` only works across popout windows since Obsidian 1.16, but
+		// the plugin supports Obsidian 1.13.4+ (see manifest `minAppVersion`)
+		// eslint-disable-next-line ts/no-deprecated
 		if (active?.instanceOf(HTMLElement)) {
 			active.blur()
 		}

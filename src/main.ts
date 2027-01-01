@@ -112,9 +112,9 @@ export default class RenamiPlugin extends Plugin {
 	}
 
 	// Typed override
-	// eslint-disable-next-line ts/no-restricted-types
+	// eslint-disable-next-line unicorn/no-null
 	override async loadData(): Promise<null | RenamiPluginSettings> {
-		// eslint-disable-next-line ts/no-restricted-types
+		// eslint-disable-next-line unicorn/no-null
 		const settings = (await super.loadData()) as null | RenamiPluginSettings
 		return settings
 	}
