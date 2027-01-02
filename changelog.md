@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.3.4] - 2027-01-01
+
+### Maintenance
+
+- Update the bundled `@kitschpatrol/renami` requirement to `^0.3.6` and exempt Renami 0.3.6 from pnpm’s minimum release age.
+- Refresh contributor tooling to shared-config 8.16, Chagent 0.11, obsidian-typings 6.69, and pnpm 12.31.0, with patch updates to `chokidar` and `tsx` ([#4](https://github.com/kitschpatrol/renami-obsidian/pull/4)).
+- Migrate the ESLint 10 peer dependency exception for `eslint-plugin-jsx-a11y` to a pnpm `:peer` override and remove the redundant build approval for `unrs-resolver`.
+- Update folder matching and HTML template assembly to satisfy the new lint rules while preserving popout window compatibility with Obsidian versions before 1.16.
+- Update the release and release-notes actions in both GitHub release workflows and use `git merge-base --is-ancestor` to verify tags against the default branch in `github-release.yml`.
+- Refresh the GitHub Actions used to set up Node.js, sync repository metadata, and open dependency-update pull requests.
+
 ## [0.3.3] - 2026-12-02
 
 ### Maintenance
@@ -126,3 +137,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [0.3.1]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.0...0.3.1
 [0.3.2]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.1...0.3.2
 [0.3.3]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.2...0.3.3
+[0.3.4]: https://github.com/kitschpatrol/renami-obsidian/compare/0.3.3...0.3.4
