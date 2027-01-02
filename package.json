@@ -40,7 +40,7 @@
 	},
 	"devDependencies": {
 		"@kitschpatrol/chagent": "^0.11.0",
-		"@kitschpatrol/renami": "^0.3.5",
+		"@kitschpatrol/renami": "^0.3.6",
 		"@kitschpatrol/shared-config": "^8.16.0",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",
