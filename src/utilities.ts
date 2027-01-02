@@ -120,10 +120,11 @@ export function sanitizeHtmlToDomWithFunction(
  * @public
  */
 export function html(strings: TemplateStringsArray, ...values: unknown[]): string {
-	const conjoined = strings.reduce(
+	let conjoined = ''
+	for (const [i, text] of strings.entries()) {
 		// eslint-disable-next-line ts/no-base-to-string
-		(result, text, i) => `${result}${text}${String(values[i] ?? '')}`,
-		'',
-	)
+		conjoined += `${text}${String(values[i] ?? '')}`
+	}
+
 	return conjoined.replaceAll(/\s+/gv, ' ')
 }
